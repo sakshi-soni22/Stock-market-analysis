@@ -148,11 +148,15 @@ No internet? `python run_pipeline.py --synthetic` and the dashboard's *synthetic
 
 ## 6. Results
 
-*By `python run_pipeline.py`:
+*By `python run_pipeline.py`: *
 
-| Ticker | Best model | RMSE | RMSE gain vs baseline | Directional acc. | Beats baseline? |
-|---|---|---|---|---|---|
-| MSFT | … | … | … | … | … |
+| **Ticker** | **Best model** | **RMSE** | **RMSE gain vs baseline** | **Directional acc.** | **Beats baseline?** |
+| ---------- | -------------- | -------- | ------------------------- | -------------------- | ------------------- |
+| MSFT       | Ridge          | 0.018004 | -0.58%                    | 51.88%               | No                  |
+| GOOG       | Ridge          | 0.020135 | -0.14%                    | 53.24%               | No                  |
+| AAPL       | Ridge          | 0.017613 | +0.12%                    | 53.75%               | Yes                 |
+| AMZN       | Random Forest  | 0.021622 | +0.72%                    | 53.07%               | Yes                 |
+| NVDA       | ARIMA          | 0.032367 | +0.83%                    | 52.05%               | Yes                 |
 
 Expect gains over the baseline to be **small or absent**. That is the realistic outcome for daily returns of liquid large caps, and reporting it honestly is the point of the project.
 
