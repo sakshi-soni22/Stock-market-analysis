@@ -148,7 +148,7 @@ No internet? `python run_pipeline.py --synthetic` and the dashboard's *synthetic
 
 ## 6. Results
 
-*Run `python run_pipeline.py` and paste your tables here.* Suggested layout:
+*By `python run_pipeline.py`:
 
 | Ticker | Best model | RMSE | RMSE gain vs baseline | Directional acc. | Beats baseline? |
 |---|---|---|---|---|---|
